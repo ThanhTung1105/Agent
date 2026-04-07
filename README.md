@@ -74,4 +74,4 @@ Truy cập API & giao diện để bắt đầu thử nghiệm agent trading.
 
 ## 📩 Liên hệ
 Nếu có bất kỳ vấn đề nào, vui lòng liên hệ:  
-📧 **chien2977@gmail.com**
+📧 **dothanhtung@gmail.com**
